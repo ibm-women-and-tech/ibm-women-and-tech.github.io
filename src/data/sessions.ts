@@ -6,7 +6,7 @@ export interface Session {
   date: string;
   url: string | null;
   tag: string;
-  status: 'live' | 'coming-soon';
+  status: 'live' | 'coming-soon' | 'in-progress';
 }
 
 export const sessions: Session[] = [
@@ -16,9 +16,9 @@ export const sessions: Session[] = [
     subtitle: "watsonx Orchestrate",
     description: "Building hands-on agents with watsonx Orchestrate & IBM Bob.",
     date: "3 July",
-    url: null,
-    tag: "watsonx Orchestrate",
-    status: "coming-soon",
+    url: "https://github.com/ibm-women-and-tech/session-1-build-your-agent",
+    tag: "WATSONX.ORCHESTRATE",
+    status: "in-progress",
   },
   {
     number: "02",
@@ -28,7 +28,7 @@ export const sessions: Session[] = [
     date: "4 September",
     url: "https://ibm-women-and-tech.github.io/session-2-ai-governance",
     tag: "watsonx.governance",
-    status: "live",
+    status: "in-progress",
   },
   {
     number: "03",
