@@ -90,13 +90,14 @@ const description = "Hands-on labs and bootcamp sessions run by the IBM Women an
 
                 <!-- In-progress card -->
                 {isInProgress && (
-                  <div class="flex-1 border border-amber-200 rounded-2xl p-6 bg-amber-50/30">
+                  <a href={session.url!}
+                     class="group flex-1 border border-amber-200 rounded-2xl p-6 bg-amber-50/30 hover:border-amber-400 hover:shadow-md transition-all">
                     {session.date && (
                       <p class="text-xs font-semibold tracking-widest uppercase text-amber-600 mb-3">{session.date}</p>
                     )}
                     <div class="flex items-baseline gap-2 mb-2">
                       <span class="text-xs font-bold text-amber-400 shrink-0">{session.number}</span>
-                      <h3 class="text-lg font-bold text-gray-900 leading-snug">{session.title}</h3>
+                      <h3 class="text-lg font-bold text-gray-900 group-hover:text-amber-700 leading-snug">{session.title}</h3>
                     </div>
                     <p class="text-sm text-gray-500 leading-relaxed mb-4">{session.description}</p>
                     {session.tag && (
@@ -104,8 +105,8 @@ const description = "Hands-on labs and bootcamp sessions run by the IBM Women an
                         {session.tag}
                       </span>
                     )}
-                    <div class="mt-4 text-xs font-semibold text-amber-600 uppercase tracking-wide">🚧 Work in progress</div>
-                  </div>
+                    <div class="mt-4 text-sm font-semibold text-amber-600 group-hover:underline">🚧 Work in progress — preview →</div>
+                  </a>
                 )}
 
                 <!-- Coming-soon card -->
