@@ -1,1 +1,24 @@
 @import "tailwindcss";
+@import "@fontsource/ibm-plex-serif/400.css";
+@import "@fontsource/ibm-plex-serif/600.css";
+@import "@fontsource/ibm-plex-sans/400.css";
+@import "@fontsource/ibm-plex-sans/600.css";
+
+@theme {
+  --font-serif: "IBM Plex Serif", ui-serif, Georgia, serif;
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-ground: #f7f5fb;
+  --color-ink: #1b1230;
+  --color-muted: #5e5670;
+  --color-rule: #ddd6ea;
+  --color-iris: #8a3ffc;
+  --color-iris-deep: #6929c4;
+  --color-magenta: #d02670;
+  --color-magenta-deep: #9f1853;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-iris-deep);
+  outline-offset: 3px;
+}
