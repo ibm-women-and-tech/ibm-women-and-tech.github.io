@@ -74,7 +74,7 @@ const description = "Hands-on labs and bootcamp sessions run by the IBM Women an
                 <div class="text-sm leading-relaxed">
                   {session.url && (
                     <a href={session.url} aria-label={`${session.status === 'no-lab' ? 'Open the Quantum Journey kit' : 'Open the lab'}: ${session.title}`}
-                       class="inline-block bg-iris-deep text-white font-semibold rounded-sm px-4 py-2 motion-safe:transition-colors hover:bg-ink">{session.status === 'no-lab' ? 'Open the Quantum Journey kit' : 'Open the lab'}</a>
+                       class={`bg-iris-deep text-white font-semibold rounded-sm px-4 motion-safe:transition-colors hover:bg-ink ${session.status === 'no-lab' ? 'block max-w-[10rem] text-center text-balance leading-snug py-2.5' : 'inline-block py-2'}`}>{session.status === 'no-lab' ? 'Open the Quantum Journey kit' : 'Open the lab'}</a>
                   )}
                   {session.registrationUrl && (
                     <a href={session.registrationUrl} aria-label={`Register: ${session.title}`}
